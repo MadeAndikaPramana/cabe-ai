@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+transformers==4.46.0
+torch==2.4.0
+peft
+scikit-learn
+pandas
+numpy
+huggingface_hub
+accelerate
